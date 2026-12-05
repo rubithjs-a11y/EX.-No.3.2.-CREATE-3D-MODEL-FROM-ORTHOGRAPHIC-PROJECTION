@@ -40,8 +40,10 @@ To create a 3D model from given orthographic projection.
 
 ## INPUT:
 ![image](https://user-images.githubusercontent.com/113594316/198823540-38a1b79a-1f68-4876-add9-adf59b98b386.png)
+<img width="807" height="571" alt="image" src="https://github.com/user-attachments/assets/a030e4b3-6a52-4bfa-94fa-04c47a205869" />
 
 ## OUTPUT:
+<img width="980" height="676" alt="image" src="https://github.com/user-attachments/assets/2f0b6dfa-f75b-4e2e-af79-c1424590343b" />
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
